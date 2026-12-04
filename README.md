@@ -196,7 +196,7 @@
   Desktop<br/><br/>
   <img src="https://img.shields.io/badge/OS-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/AMD-Ryzen_7_7700X-ED1C24?style=for-the-badge&logo=amd&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAM-32GB_DDR5_6000MTs-0071C5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAM-64GB_DDR5_6000MTs-0071C5?style=for-the-badge" />
   <img src="https://img.shields.io/badge/NVIDIA-RTX_5070-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 </p>
 
