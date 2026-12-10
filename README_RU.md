@@ -186,6 +186,13 @@
   📍 **Custom Orders** - Remote
   - ESTELAR MC ($\color{red}{\textsf{20\textdollar\ Scam}}$), Delta Media (800$), Linken Visuals (40$)
 
+<img align="right" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" />
+
+- 👨‍🏫 **Приватный учитель программирования**\
+  📆 2026 - ???\
+  📍 **Private Lessons** - Remote
+
 </details>
 
 <details>
