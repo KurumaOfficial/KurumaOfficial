@@ -11,31 +11,23 @@
   <tr>
     <td width="42%" valign="middle" align="left" style="background:#0d1117; padding:16px 18px; border-radius:8px;">
       <p style="margin:8px 0 4px; font-size:13px; line-height:1.6; color:#c9d1d9;">
-        • I take freelance orders. Full-time — only if salary starts with <code style="font-family:Consolas,'Courier New',monospace;background:#161b22;padding:1px 5px;border-radius:4px;color:#d97757;font-size:12px;">5e+12</code>.<br/>
-        • I love monotonous and boring work.<br/>
+        • <strong>I’m Kuruma, an independent developer.</strong><br/>
+        • I teach programming one-on-one.<br/>
         • The principle — “either perfect or nothing”.<br/>
+        • I like quiet.<br/>
+        • I can be slow to reply when I’m deep in a task.<br/>
+        • I like minimal interfaces and simple code.<br/>
+        • Anime and TV shows after work.<br/>
+        • I keep work discussions in writing so I can go back to the details.<br/>
+        • I love monotonous and boring work.<br/>
+        • When I keep doing the same thing by hand, I look for a step I can automate.<br/>
         • I don't ship broken. Better ship nothing.<br/>
-        • Open source is not charity. Quality costs money.<br/>
         • No compromise on quality. I cut scope.<br/>
         • I don't work for exposure.<br/>
         • I don't do free test tasks.<br/>
         • Prepayment first, work after.<br/>
         • Old code gets rewritten, not patched forever.<br/>
-        • I don't chase trends.<br/>
-        • One task at a time.
-      </p>
-      <span style="display:block;font-family:Consolas,'Courier New',monospace;font-size:12px;color:#d97757;font-weight:600;letter-spacing:1px;text-align:center;margin-top:10px;opacity:0.9;">— top 10 anime —</span>
-      <p style="margin:4px 0 8px; font-size:13px; line-height:1.6; color:#c9d1d9;">
-        1. DARLING in the FRANXX<br/>
-        2. Re:ZERO<br/>
-        3. Oshi No Ko<br/>
-        4. Fate Series<br/>
-        5. Mushoku Tensei<br/>
-        6. Spice and Wolf (2008)<br/>
-        7. Higurashi: When They Cry<br/>
-        8. Love, Chunibyo & Other Delusions!<br/>
-        9. Yosuga no Sora<br/>
-        10. Another
+        • I don't chase trends.
       </p>
       <span style="display:block;font-family:Consolas,'Courier New',monospace;font-size:12px;color:#d97757;font-weight:600;letter-spacing:1px;text-align:center;margin-top:10px;opacity:0.9;">— links —</span>
       <p style="margin:4px 0 8px; font-size:13px; line-height:1.6; color:#c9d1d9;">
@@ -57,10 +49,16 @@
 
 ---
 
-> Want to get in touch or discuss a project? Reach out on Telegram — [@Kuruma31](https://t.me/Kuruma31). Text-only, no calls.\
-> In your first message, specify the task overview, technical requirements, timeline, and budget.
+> For freelance work, message me on Telegram at [@Kuruma31](https://t.me/Kuruma31). I discuss projects in writing.\
+> In your first message, describe the task and include the technical requirements, timeline, and budget.
 >
-> *About me & workflow: Introverted, sociophobic, and a misanthrope by nature. I genuinely hate Microsoft, really love money, and prioritize solitude over unnecessary interactions. I spend minimal time online and take time to reply to messages — valuing deep focus and zero noise. In my spare time, I watch anime and rewatch legendary crime dramas: Better Call Saul, Breaking Bad, and The Sopranos. I appreciate minimalism in everything — from visual style to clean architecture. When it comes to engineering and freelance orders, I keep everything strictly pragmatic: no pointless calls, no standups, no wasted time. The deal is straightforward: clear technical requirements upfront, fixed scope and deadlines, prepayment first, followed by focused execution. You get finished, production-ready code with solid architecture and clear setup notes. Genuine bugs get resolved promptly; new features and scope additions are handled as subsequent phases.*
+> I like working somewhere quiet and having a long stretch to focus on one thing. I can take a while to reply when I’m deep in the code. I enjoy repetitive work, especially when it takes care and patience. When I keep doing the same thing by hand, I like working out which steps I can automate.
+>
+> I also work on existing codebases. I start by figuring out how the code works and what depends on the part I’m changing. I like minimal interfaces and simple architecture. In an interface, I want the next step to be easy to find. In code, I want it to be clear where a change belongs.
+>
+> I teach programming one-on-one. In my spare time, I watch anime and rewatch *Better Call Saul*, *Breaking Bad*, and *The Sopranos*.
+>
+> Before I start a freelance job, we agree on what needs to work at handover, how much it’ll cost, and when it’s due. I keep the details in writing and start after an upfront payment. If time is tight, we decide what needs to be in the first release. At handover, I provide the code and instructions for setting it up and running it. I fix bugs within the agreed scope and discuss new features as a separate phase.
 
 ---
 
