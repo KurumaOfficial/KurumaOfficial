@@ -52,13 +52,7 @@
 > For freelance work, message me on Telegram at [@Kuruma31](https://t.me/Kuruma31). I discuss projects in writing.\
 > In your first message, describe the task and include the technical requirements, timeline, and budget.
 >
-> I like working somewhere quiet and having a long stretch to focus on one thing. I can take a while to reply when I’m deep in the code. I enjoy repetitive work, especially when it takes care and patience. When I keep doing the same thing by hand, I like working out which steps I can automate.
->
-> I also work on existing codebases. I start by figuring out how the code works and what depends on the part I’m changing. I like minimal interfaces and simple architecture. In an interface, I want the next step to be easy to find. In code, I want it to be clear where a change belongs.
->
-> I teach programming one-on-one. In my spare time, I watch anime and rewatch *Better Call Saul*, *Breaking Bad*, and *The Sopranos*.
->
-> Before I start a freelance job, we agree on what needs to work at handover, how much it’ll cost, and when it’s due. I keep the details in writing and start after an upfront payment. If time is tight, we decide what needs to be in the first release. At handover, I provide the code and instructions for setting it up and running it. I fix bugs within the agreed scope and discuss new features as a separate phase.
+> I like working somewhere quiet and having a long stretch to focus on one thing. I can take a while to reply when I’m deep in the code. I enjoy repetitive work, especially when it takes care and patience. When I keep doing the same thing by hand, I like working out which steps I can automate. I also work on existing codebases. I start by figuring out how the code works and what depends on the part I’m changing. I like minimal interfaces and simple architecture. In an interface, I want the next step to be easy to find. In code, I want it to be clear where a change belongs. I teach programming one-on-one. In my spare time, I watch anime and rewatch *Better Call Saul*, *Breaking Bad*, and *The Sopranos*. Before I start a freelance job, we agree on what needs to work at handover, how much it’ll cost, and when it’s due. I keep the details in writing and start after an upfront payment. If time is tight, we decide what needs to be in the first release. At handover, I provide the code and instructions for setting it up and running it. I fix bugs within the agreed scope and discuss new features as a separate phase.
 
 ---
 
