@@ -52,7 +52,7 @@
 > По заказам пиши в Telegram [@Kuruma31](https://t.me/Kuruma31). Все детали обсуждаю письменно.\
 > В первом сообщении опиши задачу и укажи технические требования, сроки и бюджет.
 >
-> Мне нравится работать в тишине и подолгу заниматься одной задачей. Когда с головой ухожу в код, могу ответить не сразу. Люблю монотонную работу, особенно когда она требует терпения и аккуратности. Если замечаю, что несколько раз делаю одно и то же вручную, пробую понять, какие шаги можно автоматизировать. Берусь и за существующий код. Сначала разбираюсь, как он работает и что зависит от участка, который нужно менять. Люблю минимализм и в интерфейсах, и в архитектуре. В интерфейсе мне важно, чтобы было понятно, куда нажать дальше, а в коде — где вносить изменения. Веду частные уроки программирования. В свободное время смотрю аниме и пересматриваю «Лучше звоните Солу», «Во все тяжкие» и «Клан Сопрано». По заказам заранее договариваюсь о том, что должно работать к сдаче, сколько это будет стоить и когда будет готово. Фиксирую детали в переписке и начинаю после предоплаты. Если времени мало, вместе решаем, что нужно в первой версии. При сдаче отдаю код и инструкцию по настройке и запуску. Ошибки в согласованной работе исправляю, а новые функции обсуждаю как отдельный этап.
+> Берусь и за существующий код: сначала разбираюсь, как он работает и что зависит от участка, который нужно менять. В интерфейсе должно быть понятно, куда нажать дальше, а в коде — где вносить изменения. До старта фиксируем, что должно работать к сдаче, стоимость и сроки. Если времени мало, заранее решаем, что входит в первую версию. При сдаче отдаю код и инструкцию по настройке и запуску. Ошибки в согласованном объёме исправляю, а новые функции выношу в отдельный этап. В свободное время пересматриваю «Лучше звоните Солу», «Во все тяжкие» и «Клан Сопрано».
 
 ---
 
@@ -151,7 +151,7 @@
 | **[FinnBot](https://github.com/KurumaOfficial/FinnBot)** | Продакшен-система мониторинга и арбитража для маркетплейса Finn.no: парсер с пулом прокси, скоринг аномалий (Тейл-Сен), DeepSeek LLM-оценка сделок и веб-админка. | `Go` `PostgreSQL` `DeepSeek API` `Docker` | [![Stars](https://img.shields.io/github/stars/KurumaOfficial/FinnBot?style=flat-square&color=d97757)](https://github.com/KurumaOfficial/FinnBot) |
 | **[Site-Minecraft](https://github.com/KurumaOfficial/Site-Minecraft)** | Веб-витрина и донат-магазин для серверов Minecraft: интерактивный каталог товаров, модальная оплата и REST бэкенд на Go Fiber. | `JavaScript` `CSS` `Go` `Fiber` | [![Stars](https://img.shields.io/github/stars/KurumaOfficial/Site-Minecraft?style=flat-square&color=d97757)](https://github.com/KurumaOfficial/Site-Minecraft) |
 | **[DiscrAI](https://github.com/KurumaOfficial/DiscrAI)** | AI-архитектор Discord-серверов: генерация структуры каналов и ролей по текстовому описанию, наглядный план-превью, настройка прав через мульти-LLM или bridge-режим. | `Node.js` `discord.js` `OpenRouter` | [![Stars](https://img.shields.io/github/stars/KurumaOfficial/DiscrAI?style=flat-square&color=d97757)](https://github.com/KurumaOfficial/DiscrAI) |
-| **[Strange Visuals](https://github.com/KurumaOfficial/Strange_Visuals)** | Оживший заброшенный визуальный мод для Minecraft Fabric: отрефакторенный легаси-код, сборка на Gradle, Java 21. | `Java` `Fabric` `Gradle` | [![Stars](https://img.shields.io/github/stars/KurumaOfficial/Strange_Visuals?style=flat-square&color=d97757)](https://github.com/KurumaOfficial/Strange_Visuals) |
+| **[Strange Visuals](https://github.com/KurumaOfficial/Strange_Visuals)** | Модульный визуальный клиент для Minecraft 1.21.11 на Fabric: 9 дизайнов меню, 9 макетов HUD, стартовые экраны, шейдерные погода и небо, эффекты рук, косметика и около 250 функций, переключаемых на лету. Каждый модуль — отдельный Fabric-мод, собранный в один jar. | `Java` `Fabric` `Gradle` | [![Stars](https://img.shields.io/github/stars/KurumaOfficial/Strange_Visuals?style=flat-square&color=d97757)](https://github.com/KurumaOfficial/Strange_Visuals) |
 | **[AMC Launcher](https://github.com/KurumaOfficial/AMC-Launcher)** | Быстрый модульный лаунчер Minecraft (Aleph Minecraft Client): ядро на Rust, изоляция инстансов, валидация ассетов и низкое потребление RAM. | `Rust` `Cargo` `Minecraft` | [![Stars](https://img.shields.io/github/stars/KurumaOfficial/AMC-Launcher?style=flat-square&color=d97757)](https://github.com/KurumaOfficial/AMC-Launcher) |
 
 </details>
@@ -162,7 +162,7 @@
 ## Образование
 
 - 📖 **IM — Informasjonsteknologi og medieproduksjon**\
-  📆 2026 - 2030\
+  📆 2026 – 2030\
   📍 **Sentrum videregående skole** - Kongsvinger, Norway
 
 ## Опыт
@@ -174,15 +174,15 @@
 <img align="right" src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram" />
 
 - 👨‍💻 **Freelance Developer**\
-  📆 2026 - ???\
+  📆 2026 – н.в.\
   📍 **Custom Orders** - Remote
-  - ESTELAR MC ($\color{red}{\textsf{20\textdollar\ Scam}}$), Delta Media (800$), Linken Visuals (40$)
+  - ESTELAR MC ($\color{red}{\textsf{\textdollar 20\ Scam}}$), Delta Media ($800), Linken Visuals ($40)
 
 <img align="right" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
 <img align="right" src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust" />
 
 - 👨‍🏫 **Приватный учитель программирования**\
-  📆 2026 - ???\
+  📆 2026 – н.в.\
   📍 **Private Lessons** - Remote
 
 </details>
@@ -249,14 +249,21 @@
   <!-- GitHub Readme Streak Stats - https://github.com/DenverCoder1/github-readme-streak-stats -->
   <p align="center">
     <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-      <img title="🔥 Get streak stats for your profile" alt="Kuruma's streak" src="https://streak-stats.demolab.com/?user=KurumaOfficial&theme=monokai-metallian&hide_border=true&border_radius=6&background=0d1117&ring=d97757&fire=d97757&currStreakLabel=d97757"/>
+      <img title="🔥 Get streak stats for your profile" alt="Kuruma's streak" src="https://streak-stats.demolab.com/?user=KurumaOfficial&theme=monokai-metallian&hide_border=true&border_radius=6&background=0d1117&ring=d97757&fire=d97757&currStreakLabel=d97757#gh-dark-mode-only"/>
+      <img title="🔥 Get streak stats for your profile" alt="Kuruma's streak" src="https://streak-stats.demolab.com/?user=KurumaOfficial&theme=default&hide_border=true&border_radius=6&background=ffffff&ring=d97757&fire=d97757&currStreakLabel=d97757&currStreakNum=24292f&sideNums=24292f&sideLabels=57606a&dates=57606a&stroke=d0d7de#gh-light-mode-only"/>
     </a>
   </p>
 
   <!-- https://github.com/anuraghazra/github-readme-stats -->
   <p align="center">
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Kuruma's Github Stats" src="https://github-stats-extended.vercel.app/api?username=KurumaOfficial&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=d97757&icon_color=d97757&text_color=c9d1d9" height="192px"/></a>
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Kuruma's Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=KurumaOfficial&langs_count=8&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=d97757&text_color=c9d1d9&hide=Jupyter%20Notebook" height="192px"/></a>
+    <a href="https://github.com/anuraghazra/github-readme-stats">
+      <img alt="Kuruma's Github Stats" src="https://github-stats-extended.vercel.app/api?username=KurumaOfficial&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=d97757&icon_color=d97757&text_color=c9d1d9#gh-dark-mode-only" height="192px"/>
+      <img alt="Kuruma's Github Stats" src="https://github-stats-extended.vercel.app/api?username=KurumaOfficial&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&bg_color=ffffff&title_color=d97757&icon_color=d97757&text_color=24292f#gh-light-mode-only" height="192px"/>
+    </a>
+    <a href="https://github.com/anuraghazra/github-readme-stats">
+      <img alt="Kuruma's Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=KurumaOfficial&langs_count=8&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=d97757&text_color=c9d1d9&hide=Jupyter%20Notebook#gh-dark-mode-only" height="192px"/>
+      <img alt="Kuruma's Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=KurumaOfficial&langs_count=8&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=d97757&text_color=24292f&hide=Jupyter%20Notebook#gh-light-mode-only" height="192px"/>
+    </a>
   </p>
 
   <h3>📈 График контрибуций</h3>
@@ -265,10 +272,16 @@
   <table>
     <tr>
       <td width="67%" align="center">
-        <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img alt="Kuruma's Contribution Chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KurumaOfficial&theme=github_dark" width="100%" /></a>
+        <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+          <img alt="Kuruma's Contribution Chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KurumaOfficial&theme=github_dark#gh-dark-mode-only" width="100%" />
+          <img alt="Kuruma's Contribution Chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KurumaOfficial&theme=github#gh-light-mode-only" width="100%" />
+        </a>
       </td>
       <td width="33%" align="center">
-        <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img alt="Kuruma's Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KurumaOfficial&theme=github_dark&utcOffset=1" width="100%" /></a>
+        <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+          <img alt="Kuruma's Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KurumaOfficial&theme=github_dark&utcOffset=1#gh-dark-mode-only" width="100%" />
+          <img alt="Kuruma's Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KurumaOfficial&theme=github&utcOffset=1#gh-light-mode-only" width="100%" />
+        </a>
       </td>
     </tr>
   </table>
@@ -278,7 +291,7 @@
 ---
 
 <p align="center">
-  <a href="https://wettea.net"><img src="https://img.shields.io/badge/-1d1d1b?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMuNSAzLjUgOCAyMCAxMiA5LjUgMTYgMjAgMjAuNSAzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5Nzc1NyIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==&style=flat-square" alt="Wettea"/></a>
+  <a href="https://wettea.net"><img src="https://img.shields.io/badge/-1d1d1b?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMuNSAzLjUgOCAyMCAxMiA5LjUgMTYgMjAgMjAuNSAzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5Nzc1NyIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==&style=flat-square" alt="WeTTeA"/></a>
   <a href="https://aleph.icu"><img src="https://img.shields.io/badge/-1d1d1b?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMy41IiB5PSIzLjUiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDk3NzU3IiBzdHJva2Utd2lkdGg9IjIuNSIvPjwvc3ZnPg==&style=flat-square" alt="Aleph Studio"/></a>
   <a href="#"><img src="https://img.shields.io/badge/-1d1d1b?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDMgMjIgMjFIMloiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5Nzc1NyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=&style=flat-square" alt="Holo Project"/></a>
 </p>
